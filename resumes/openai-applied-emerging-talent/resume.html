@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Harshit Kumar Sharma - Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: Letter; margin: 0.38in 0.48in; }
+  * { box-sizing: border-box; }
+  body { font-family: 'Open Sans', Arial, sans-serif; font-size: 9.3pt; line-height: 1.32; color: #111; margin: 0; }
+  a { color: #1f4e9b; text-decoration: none; }
+  header { text-align: center; margin-bottom: 4px; }
+  h1 { font-size: 20pt; letter-spacing: 1.5px; margin: 0; font-weight: 700; }
+  .tagline { color: #1f4e9b; font-weight: 600; font-size: 10pt; margin: 2px 0; }
+  .contact { font-size: 8.9pt; }
+  h2 { color: #1f4e9b; font-size: 10.2pt; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1.2px solid #1f4e9b; margin: 7px 0 3px; padding-bottom: 1px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .row b { font-weight: 700; }
+  .row .r { white-space: nowrap; font-size: 9pt; }
+  .sub { font-style: italic; color: #333; font-size: 9pt; }
+  .tech { font-style: italic; color: #333; font-weight: 400; font-size: 9pt; }
+  ul { margin: 1px 0 4px; padding-left: 16px; }
+  li { margin: 1px 0; }
+  p { margin: 0; }
+  .skills p { margin: 1px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>HARSHIT KUMAR SHARMA</h1>
+  <div class="tagline">Software Engineer · Full-Stack Products on LLMs · React · TypeScript · Python</div>
+  <div class="contact">Lucknow, India | +91 73093 40382 | <a href="mailto:harshitkrsharma07@gmail.com">harshitkrsharma07@gmail.com</a></div>
+  <div class="contact"><a href="https://harsh1t.vercel.app">harsh1t.vercel.app</a> | <a href="https://github.com/Harsh1t-S">github.com/Harsh1t-S</a> | <a href="https://linkedin.com/in/harsh1ts">linkedin.com/in/harsh1ts</a></div>
+</header>
+
+<h2>Summary</h2>
+<p>B.Tech CSE student and Full Stack Development Intern who ships AI features to real users end to end — from React UI to API, database and
+deployment, working directly with clients to turn loosely defined asks into shipped features. Built LLM products across the stack: a Gemini
+vision pipeline in production, CI-style <b>evals for AI agents</b>, streaming chat with hardened error handling, and RAG with grounded citations.
+Optimizes for speed (11 s &rarr; 2.5 s on a core AI flow) and writes the tests that keep products reliable.</p>
+
+<h2>Education</h2>
+<div class="row"><b>Shri Ram Swaroop Memorial College of Engineering &amp; Management, Lucknow</b><span class="r">Sep 2024 – Jul 2028</span></div>
+<div class="sub">B.Tech, Computer Science &amp; Engineering</div>
+
+<h2>Experience</h2>
+<div class="row"><b>Trusting Brains IT Services — Full Stack Development Intern</b><span class="r">Aug 2026 – Present</span></div>
+<div class="sub">Remote · Selected after placing 2nd in the company's Fullstack Intern assessment (via Unstop)</div>
+<ul>
+  <li><b>Bookshelf.cv</b> (React 19, Express 5, MySQL/TiDB) — authored 40 of 42 commits on a live consumer product. Shipped an
+    <b>AI shelf-photo scan</b> with Google Gemini that matches books through batched Open Library queries, cutting matching for a 34-book
+    shelf from ~11 s to <b>2.5 s</b>; also built Google sign-in, Razorpay payments, Goodreads sync, an admin panel and mobile layout fixes.</li>
+  <li><b>Loan CRM</b> (React, Node.js, Sequelize, MySQL) — added 400 ms debounced search to every list screen (one API request per
+    search), rebuilt login and Excel import to work down to 375 px, and shipped a Lenders &amp; NBFC module with 9 REST endpoints;
+    audited 191 spec features and traced production bugs to root cause.</li>
+  <li><b>Syntellos AI</b> (company site) — rebuilt the React home page and solution pages; built an admin blog CMS with a rich-text editor,
+    media uploads and newsletter flows; added SEO metadata and redirects so existing links kept working; added a lead form with WhatsApp hand-off.</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="row"><span><b>Agent Aegis — CI for AI Agents</b> <span class="tech">Python, FastAPI, React, TypeScript, PostgreSQL</span></span><a class="r" href="https://agent-aegis.vercel.app">agent-aegis.vercel.app</a></div>
+<ul>
+  <li>Evaluation harness that <b>generates a test suite from an agent's own system prompt and tool schema</b>, runs it in a sandbox and
+    scores reliability across versions — failing the release in CI before an unsafe tool call reaches a customer.</li>
+  <li>Backed by 300+ regression tests and GitHub Actions checks.</li>
+</ul>
+<div class="row"><span><b>Orbit Navigator — Adaptive Learning App</b> <span class="tech">React, FastAPI, Streaming APIs</span></span><a class="r" href="https://orbit-navigator.vercel.app">orbit-navigator.vercel.app</a></div>
+<ul>
+  <li>Turns a learner's goal into a prerequisite-locked route of live-sourced resources, with a <b>streaming "Ask AI" chat</b> that explains each
+    choice; hardened with SSE error handling, request timeouts and a 54-test regression suite.</li>
+</ul>
+<div class="row"><span><b>RAG Systems — Finance &amp; Supply Chain</b> <span class="tech">Python, LangChain, ChromaDB, embeddings</span></span><a class="r" href="https://github.com/Harsh1t-S/finance-rag">github.com/Harsh1t-S/finance-rag</a></div>
+<ul>
+  <li>Two retrieval-augmented Q&amp;A systems over long corporate reports that answer with <b>full source citations</b>; built for the
+    HCLTech x Economic Times AI Masterclass.</li>
+</ul>
+<div class="row"><span><b>ForgeChess — Offline Chess PWA</b> <span class="tech">JavaScript, Web Workers, WebAssembly, Service Worker</span></span><a class="r" href="https://forgechess.vercel.app">forgechess.vercel.app</a></div>
+<ul>
+  <li>From-scratch chess engine in a Web Worker (230–280k nodes/s in the browser, legal moves verified by perft tests) so the UI never
+    blocks; lazy-loads a 575 KB Stockfish WASM build and caches it so analysis works offline.</li>
+</ul>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> TypeScript, JavaScript, Python, SQL, HTML5, CSS3, C++</p>
+  <p><b>AI &amp; LLMs:</b> OpenAI &amp; Gemini APIs, LLM agents &amp; tool calling, evals, RAG (LangChain, ChromaDB), LangGraph, embeddings, streaming (SSE)</p>
+  <p><b>Frontend:</b> React 19, Vite, Tailwind CSS, React Router, responsive / mobile-first UI, PWAs, Web Workers, performance profiling</p>
+  <p><b>Backend &amp; Data:</b> Node.js, Express, FastAPI, Flask, REST APIs, OAuth / JWT, Prisma, Sequelize, PostgreSQL, MySQL / TiDB, MongoDB</p>
+  <p><b>Tools:</b> Git, GitHub Actions CI, Docker, Vercel, pytest, Node test runner, Chrome DevTools</p>
+</div>
+
+<h2>Achievements</h2>
+<ul>
+  <li><b>Rank 1</b> (Round 1, score 99.71), HCLTech AMPlified: The AI/ML Challenge 2026 &nbsp;|&nbsp; 1st Runner-Up, TNX CODATHON 2K26</li>
+  <li><b>All India Rank 14</b>, HPE CodeWars 2024 (AIR 50 in 2023) &nbsp;|&nbsp; Winner, Byte Battle 2025 (CSI, SRMCEM)</li>
+</ul>
+</body>
+</html>
